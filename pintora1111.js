@@ -30,7 +30,7 @@ const PERSONAJE = {
   secretos: [
     "Finges dedicarte a la pintura, pero en realidad has llegado a la mansión en busca de tu hermano desaparecido. Tenía debilidad por las drogas, bebía demasiado, se había convertido en el amante de alguien adinerado… pero, a pesar de todo, sigue siendo tu hermano.",
     "Has descubierto que su pista se perdió en la mansión Cthulhu hace ya varios años. Fue invitado a una fiesta junto a los compañeros que frecuentaba por aquel entonces, pero nadie ha vuelto a verle desde aquella noche. Cuando informaste a la policía de tus descubrimientos, alegaron que los dueños de la mansión Cthulhu provienen de una importante estirpe de la región y se negaron a escucharte. Así que decidiste que tarde o temprano te acercarías a la casa por tu cuenta y riesgo para investigar.",
-    "Te han invitado en más de una ocasión a la vivienda y has registrado los terrenos colándote por la noche, pero de momento no has conseguido gran cosa. Sólo has descubierto que el __CHÓFER__ de la mansión se acuesta con el MOZO DE CUADRAS, un hecho del que tienes constancia fotográfica. Quién sabe, quizás te sirva de algo en el futuro.",
+    "Te han invitado en más de una ocasión a la vivienda y has registrado los terrenos colándote por la noche, pero de momento no has conseguido gran cosa. Sólo has descubierto que el __CHÓFER__ de la mansión se acuesta con el __MOZO DE CUADRAS__, un hecho del que tienes constancia fotográfica. Quién sabe, quizás te sirva de algo en el futuro.",
     "Aunque temes que tu hermano ya no esté vivo, esperas encontrar el cadáver. Deberías reconocerlo gracias al colgante en forma de sol que llevaba, a juego con tu colgante de luna. No piensas darte por satisfecha sólo con encontrar el cadáver: el culpable debe pagar por sus actos.",
     "No has concluido tu investigación cuando se produce un asesinato en la casa: ¿habrá sido la misma persona que supuestamente acabó con la vida de tu hermano? No es momento de bajar la guardia, puesto que le culpable podría adivinar que estás tras su pista. Si descubre quién eres, quizás te conviertas en su próxima víctima."
   ],
@@ -43,7 +43,7 @@ const PERSONAJE = {
     "03:00\t Descubres que el candado de la puerta que lleva al sótano está abierto. Cuando te dispones a entrar, notas que alguien va a agarrarte. Reaccionas al momento: golpeas a la persona que se ha acercado y la dejas inconsciente. Cuando ves que era la __PERIODISTA__, te preguntas lo que pretendía vagando por la mansión en plena noche. Crees que no te ha visto, pero por si acaso decides regresar a tu habitación lo antes posible."
   ],
   pertenencias: [
-    "* **Fotografía íntima**: Muestra al __CHÓFER__ y al MOZO DE CUADRAS desnudos en la cama. ",
+    "* **Fotografía íntima**: Muestra al __CHÓFER__ y al __MOZO DE CUADRAS__ desnudos en la cama. ",
     "* **Colgante con forma de luna**: Es hermoso. Parece ir a conjunto con otra pieza.",
     "* **Libro de bocetos**: Las páginas están en blanco.",
     "* **Cámara**: Se trata de una cámara de fotos normal y corriente. Acaban de cambiar el carrete."
